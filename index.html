@@ -90,173 +90,6 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
     }
-    .intro-actions {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-      margin-top: 4px;
-    }
-    .intro-showcase-btn {
-      border: 1px solid rgba(73, 43, 26, 0.28);
-      background: rgba(250, 239, 207, 0.72);
-      color: var(--ink);
-      font-family: "Courier Prime", monospace;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      padding: 11px 18px;
-      cursor: pointer;
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-      box-shadow: 0 8px 20px -14px rgba(73, 43, 26, 0.45);
-    }
-    .intro-showcase-btn:hover {
-      transform: translateY(-2px);
-      border-color: var(--ink);
-      box-shadow: 0 12px 26px -12px rgba(73, 43, 26, 0.5);
-    }
-
-    /* —— Showcase —— */
-    #showcase {
-      display: none;
-      padding: 20px 18px 72px;
-      max-width: 1180px;
-      margin: 0 auto;
-      min-height: 100%;
-    }
-    #showcase.show { display: block; }
-
-    .showcase-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 28px;
-      flex-wrap: wrap;
-    }
-    .showcase-heading {
-      text-align: center;
-      flex: 1;
-      min-width: 200px;
-    }
-    .showcase-heading strong {
-      display: block;
-      font-size: clamp(13px, 2vw, 16px);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-    .showcase-heading span {
-      display: block;
-      margin-top: 4px;
-      font-size: 11px;
-      color: var(--ink-soft);
-      letter-spacing: 0.06em;
-    }
-    .showcase-hero {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 16px;
-      margin-bottom: 44px;
-    }
-    .showcase-hint {
-      margin: 0;
-      font-size: 11px;
-      color: var(--ink-soft);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-    .flip-scene {
-      width: min(92vw, 640px);
-      aspect-ratio: 2014 / 1277;
-      perspective: 1400px;
-      cursor: pointer;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .flip-scene.hero-scene { filter: drop-shadow(0 32px 56px rgba(73, 43, 26, 0.34)); }
-    .tilt-wrap {
-      width: 100%;
-      height: 100%;
-      transform-style: preserve-3d;
-      transition: transform 0.12s ease-out;
-      will-change: transform;
-    }
-    .flip-card {
-      position: relative;
-      width: 100%;
-      height: 100%;
-      transform-style: preserve-3d;
-      transition: transform 0.72s cubic-bezier(0.4, 0.15, 0.2, 1);
-    }
-    .flip-card.flipped { transform: rotateY(180deg); }
-    .flip-face {
-      position: absolute;
-      inset: 0;
-      border-radius: 14px;
-      overflow: hidden;
-      backface-visibility: hidden;
-      -webkit-backface-visibility: hidden;
-      box-shadow:
-        inset 0 0 0 1px rgba(73, 43, 26, 0.12),
-        0 4px 0 rgba(73, 43, 26, 0.06);
-    }
-    .flip-face img,
-    .flip-face canvas {
-      width: 100%;
-      height: 100%;
-      display: block;
-      object-fit: cover;
-    }
-    .flip-face.back { transform: rotateY(180deg); }
-    .showcase-swatches {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-      justify-content: center;
-      margin-top: 4px;
-    }
-    .showcase-swatches .swatch { width: 38px; height: 38px; }
-    .showcase-grid-label {
-      text-align: center;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-      margin: 0 0 18px;
-    }
-    .showcase-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px 18px;
-      max-width: 920px;
-      margin: 0 auto;
-    }
-    @media (min-width: 720px) {
-      .showcase-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    }
-    .showcase-item {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-    }
-    .showcase-item .flip-scene {
-      width: 100%;
-      filter: drop-shadow(0 16px 28px rgba(73, 43, 26, 0.22));
-      transition: filter 0.25s ease, transform 0.25s ease;
-    }
-    .showcase-item .flip-scene:hover {
-      filter: drop-shadow(0 22px 36px rgba(73, 43, 26, 0.3));
-      transform: translateY(-3px);
-    }
-    .showcase-item-label {
-      font-size: 10px;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-    }
 
     /* —— App —— */
     #app {
@@ -579,10 +412,10 @@
       box-shadow: 0 0 0 3px rgba(73, 43, 26, 0.12), inset 0 0 0 1px rgba(73, 43, 26, 0.15);
       transform: scale(1.08);
     }
-    .swatch.yellow { background: #d3be86; }
-    .swatch.mint { background: #9db595; }
-    .swatch.pink { background: #c0998f; }
-    .swatch.blue { background: #8ba3aa; }
+    .swatch.yellow { background: #e8d5a3; }
+    .swatch.mint { background: #9fd4b8; }
+    .swatch.pink { background: #e8b4b8; }
+    .swatch.blue { background: #8fc5d4; }
 
     .sig-wrap {
       background: rgba(255, 253, 246, 0.55);
@@ -767,10 +600,6 @@
         opacity: 1;
         transform: none;
       }
-      .flip-card,
-      .tilt-wrap {
-        transition: none;
-      }
     }
   </style>
 </head>
@@ -779,49 +608,7 @@
   <div id="intro">
     <div class="intro-prompt">Click to make your own</div>
     <button type="button" class="intro-card" id="introCard" aria-label="Start making your ID"></button>
-    <div class="intro-actions">
-      <div class="intro-hint">Permanent License of Travel</div>
-      <button type="button" class="intro-showcase-btn" id="openShowcaseBtn">View card designs</button>
-    </div>
-  </div>
-
-  <div id="showcase" hidden>
-    <div class="showcase-top">
-      <button type="button" class="back-btn" id="showcaseBackBtn" aria-label="Back to start">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-        Back
-      </button>
-      <div class="showcase-heading">
-        <strong>Card Showcase</strong>
-        <span>Front &amp; back — click any card to flip</span>
-      </div>
-      <button type="button" class="btn btn-primary" id="showcaseMakeBtn">Make yours</button>
-    </div>
-
-    <section class="showcase-hero" aria-label="Featured card preview">
-      <p class="showcase-hint">Click or tap to flip</p>
-      <div class="flip-scene hero-scene" id="heroScene" tabindex="0" role="button" aria-label="Featured card — click to flip">
-        <div class="tilt-wrap" id="heroTilt">
-          <div class="flip-card" id="heroFlipCard">
-            <div class="flip-face front">
-              <canvas id="heroFrontCanvas" width="2014" height="1277" aria-label="ID card front preview"></canvas>
-            </div>
-            <div class="flip-face back">
-              <img id="heroBackImg" src="./static/media/cardback-yellow.png" alt="ID card back">
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="showcase-swatches" id="showcaseSwatches">
-        <button type="button" class="swatch yellow active" data-color="yellow" title="Yellow" aria-label="Yellow"></button>
-        <button type="button" class="swatch mint" data-color="mint" title="Mint" aria-label="Mint"></button>
-        <button type="button" class="swatch pink" data-color="pink" title="Pink" aria-label="Pink"></button>
-        <button type="button" class="swatch blue" data-color="blue" title="Blue" aria-label="Blue"></button>
-      </div>
-    </section>
-
-    <p class="showcase-grid-label">All four colorways</p>
-    <div class="showcase-grid" id="showcaseGrid"></div>
+    <div class="intro-hint">Permanent License of Travel</div>
   </div>
 
   <div id="app">
@@ -944,40 +731,9 @@
       pink: "./static/media/cardbg-pink.e650dcdb.png",
       blue: "./static/media/cardbg-blue.279c7cd5.png"
     };
-    const BACKS = {
-      yellow: "./static/media/cardback-yellow.png",
-      mint: "./static/media/cardback-mint.png",
-      pink: "./static/media/cardback-pink.png",
-      blue: "./static/media/cardback-blue.png"
-    };
-    const COLOR_NAMES = {
-      yellow: "Yellow",
-      mint: "Mint",
-      pink: "Pink",
-      blue: "Blue"
-    };
-    const DEMO = {
-      id: "TTC6252021",
-      name: "Tyler Okonma",
-      dob: "03/06/91",
-      place: "Los Angeles, CA",
-      issue: "06/25/2021"
-    };
 
     const intro = document.getElementById("intro");
     const introCard = document.getElementById("introCard");
-    const openShowcaseBtn = document.getElementById("openShowcaseBtn");
-    const showcase = document.getElementById("showcase");
-    const showcaseBackBtn = document.getElementById("showcaseBackBtn");
-    const showcaseMakeBtn = document.getElementById("showcaseMakeBtn");
-    const heroScene = document.getElementById("heroScene");
-    const heroTilt = document.getElementById("heroTilt");
-    const heroFlipCard = document.getElementById("heroFlipCard");
-    const heroFrontCanvas = document.getElementById("heroFrontCanvas");
-    const heroBackImg = document.getElementById("heroBackImg");
-    const heroFrontCtx = heroFrontCanvas.getContext("2d");
-    const showcaseSwatches = document.getElementById("showcaseSwatches");
-    const showcaseGrid = document.getElementById("showcaseGrid");
     const app = document.getElementById("app");
     const backBtn = document.getElementById("backBtn");
     const canvas = document.getElementById("cardCanvas");
@@ -1029,147 +785,6 @@
       copyLayer: null,
       ready: false
     };
-
-    let showcaseColor = "yellow";
-    let showcaseReady = false;
-    const showcaseFrontCanvases = {};
-
-    function drawDemoCard(targetCtx, color) {
-      if (!state.ready) return;
-      const bg = state.bgs[color] || state.bgs.yellow;
-      targetCtx.clearRect(0, 0, RENDER_W, RENDER_H);
-      targetCtx.drawImage(bg, 0, 0, RENDER_W, RENDER_H);
-      targetCtx.drawImage(state.copyLayer, 0, 0, RENDER_W, RENDER_H);
-
-      targetCtx.fillStyle = "#000";
-      targetCtx.textAlign = "left";
-      targetCtx.font = FIELD_FONT;
-
-      function drawCentered(text, y, centerX) {
-        if (!text) return;
-        const w = targetCtx.measureText(text).width;
-        targetCtx.fillText(text, (centerX || TEXT_X) - w / 2, y);
-      }
-
-      drawCentered(DEMO.id, FIELDS.id.y, FIELDS.id.centerX);
-      drawCentered(DEMO.name, FIELDS.name.y);
-      drawCentered(DEMO.dob, FIELDS.dob.y);
-      drawCentered(DEMO.place, FIELDS.place.y);
-      drawCentered(DEMO.issue, FIELDS.issue.y);
-
-      targetCtx.font = '60px "Rock Salt", cursive';
-      const sigW = targetCtx.measureText(DEMO.name).width;
-      targetCtx.fillText(DEMO.name, 1415 - sigW / 2, 1090);
-    }
-
-    function renderShowcaseFronts() {
-      if (!showcaseReady) return;
-      drawDemoCard(heroFrontCtx, showcaseColor);
-      Object.keys(showcaseFrontCanvases).forEach(function (color) {
-        drawDemoCard(showcaseFrontCanvases[color].getContext("2d"), color);
-      });
-    }
-
-    function setShowcaseColor(color) {
-      showcaseColor = color;
-      heroBackImg.src = BACKS[color];
-      showcaseSwatches.querySelectorAll(".swatch").forEach(function (btn) {
-        btn.classList.toggle("active", btn.dataset.color === color);
-      });
-      renderShowcaseFronts();
-    }
-
-    function bindFlipCard(scene, card) {
-      scene.addEventListener("click", function () {
-        card.classList.toggle("flipped");
-      });
-      scene.addEventListener("keydown", function (e) {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          card.classList.toggle("flipped");
-        }
-      });
-    }
-
-    function bindHeroTilt() {
-      heroScene.addEventListener("mousemove", function (e) {
-        const rect = heroScene.getBoundingClientRect();
-        const x = (e.clientX - rect.left) / rect.width - 0.5;
-        const y = (e.clientY - rect.top) / rect.height - 0.5;
-        heroTilt.style.transform =
-          "rotateX(" + (-y * 14) + "deg) rotateY(" + (x * 16) + "deg)";
-      });
-      heroScene.addEventListener("mouseleave", function () {
-        heroTilt.style.transform = "";
-      });
-    }
-
-    function bindHeroFlip() {
-      bindFlipCard(heroScene, heroFlipCard);
-      bindHeroTilt();
-    }
-
-    function buildShowcaseGrid() {
-      showcaseGrid.innerHTML = "";
-      Object.keys(COLORS).forEach(function (color) {
-        const item = document.createElement("div");
-        item.className = "showcase-item";
-
-        const scene = document.createElement("div");
-        scene.className = "flip-scene";
-        scene.setAttribute("tabindex", "0");
-        scene.setAttribute("role", "button");
-        scene.setAttribute("aria-label", COLOR_NAMES[color] + " card — click to flip");
-
-        const card = document.createElement("div");
-        card.className = "flip-card";
-
-        const frontFace = document.createElement("div");
-        frontFace.className = "flip-face front";
-        const canvas = document.createElement("canvas");
-        canvas.width = RENDER_W;
-        canvas.height = RENDER_H;
-        canvas.setAttribute("aria-hidden", "true");
-        showcaseFrontCanvases[color] = canvas;
-        frontFace.appendChild(canvas);
-
-        const backFace = document.createElement("div");
-        backFace.className = "flip-face back";
-        const img = document.createElement("img");
-        img.src = BACKS[color];
-        img.alt = COLOR_NAMES[color] + " card back";
-        backFace.appendChild(img);
-
-        card.appendChild(frontFace);
-        card.appendChild(backFace);
-        scene.appendChild(card);
-        item.appendChild(scene);
-
-        const label = document.createElement("span");
-        label.className = "showcase-item-label";
-        label.textContent = COLOR_NAMES[color];
-        item.appendChild(label);
-
-        showcaseGrid.appendChild(item);
-        bindFlipCard(scene, card);
-      });
-    }
-
-    function openShowcase() {
-      intro.classList.add("hide");
-      app.classList.remove("ready", "show");
-      showcase.hidden = false;
-      showcase.classList.add("show");
-      heroFlipCard.classList.remove("flipped");
-      heroTilt.style.transform = "";
-      setShowcaseColor(showcaseColor);
-    }
-
-    function closeShowcase() {
-      showcase.classList.remove("show");
-      showcase.hidden = true;
-      intro.classList.remove("hide");
-    }
 
     function showToast(msg) {
       toast.textContent = msg;
@@ -1289,8 +904,6 @@
 
     function openEditor() {
       intro.classList.add("hide");
-      showcase.classList.remove("show");
-      showcase.hidden = true;
       app.classList.add("show");
       app.classList.remove("ready");
       // retrigger staggered entrance animations
@@ -1306,21 +919,9 @@
       intro.classList.remove("hide");
     }
 
-    // Intro / back / showcase
+    // Intro / back
     introCard.addEventListener("click", openEditor);
-    openShowcaseBtn.addEventListener("click", openShowcase);
     backBtn.addEventListener("click", goBack);
-    showcaseBackBtn.addEventListener("click", closeShowcase);
-    showcaseMakeBtn.addEventListener("click", openEditor);
-    bindHeroFlip();
-    buildShowcaseGrid();
-
-    showcaseSwatches.querySelectorAll(".swatch").forEach(function (btn) {
-      btn.addEventListener("click", function (e) {
-        e.stopPropagation();
-        setShowcaseColor(btn.dataset.color);
-      });
-    });
 
     // Assets
     Promise.all([
@@ -1336,17 +937,12 @@
       state.bgs.blue = imgs[3];
       state.copyLayer = imgs[4];
       state.ready = true;
-      showcaseReady = true;
       if (document.fonts && document.fonts.ready) {
         document.fonts.load('90px "Nanum Pen Script"');
         document.fonts.load('60px "Rock Salt"');
-        document.fonts.ready.then(function () {
-          draw();
-          renderShowcaseFronts();
-        });
+        document.fonts.ready.then(draw);
       } else {
         draw();
-        renderShowcaseFronts();
       }
     }).catch(function () {
       showToast("Could not load card assets");
